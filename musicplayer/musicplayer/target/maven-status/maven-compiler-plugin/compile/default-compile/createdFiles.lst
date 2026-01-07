@@ -1,0 +1,7 @@
+com\music\musicplayer\controller\TestController.class
+com\music\musicplayer\model\User.class
+com\music\musicplayer\MusicplayerApplication.class
+com\music\musicplayer\repository\SongRepository.class
+com\music\musicplayer\controller\SongController.class
+com\music\musicplayer\repository\UserRepository.class
+com\music\musicplayer\model\Song.class
